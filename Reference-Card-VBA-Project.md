@@ -1,1 +1,1 @@
-.
+![Images test](https://github.com/CodeforAustralia/VBAspecies/blob/master/public/img/magnifier.png).
