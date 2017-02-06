@@ -2,11 +2,12 @@
 VBAspecies API is building in a server side JavaScript platform with Node.js and MongoDB.
 
 **Prerequisites**
+----
 
 - This how-to is based on an installation over an Ubuntu 14.04.4 LTS server that contains a stable version of Node.js in its default repositories.
 - You should have a non-root user with sudo privileges.
 
-Install Node.js and npm (Node.js package manager)
+###Install Node.js and npm (Node.js package manager)
 
 As I mentioned before, Ubuntu 14.04.4 LTS contains a stable version of Node.js in its default repositories. Therefore, the only thing that you need to do it is first of all refresh your local package index and then install it form the repositories:
 
