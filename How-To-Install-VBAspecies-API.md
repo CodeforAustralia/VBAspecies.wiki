@@ -11,12 +11,12 @@ VBAspecies API is building in a server side JavaScript platform with Node.js and
 
 As I mentioned before, Ubuntu 14.04.4 LTS contains a stable version of Node.js in its default repositories. Therefore, the only thing that you need to do is, first of all, refresh your local package index and then install it from the repositories:
 
-    sudo apt-get update
-    sudo apt-get install nodejs
+    $ sudo apt-get update
+    $ sudo apt-get install nodejs
 
 The next step is check out if the installation went good typing for example the command to get the Node.js' version:
 
-    node -v
+    $ node -v
 
 Then you need to install the npm package, that will allow you to install modules and packages to use with Node.js.
 
@@ -24,8 +24,44 @@ Then you need to install the npm package, that will allow you to install modules
 
 And again you should check out the installation status getting the npm's version:
 
-    npm -v
+    $ npm -v
 
 ###Install MongoDB
 
 In [this link](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) you can find the whole and official procedure to install MongoDB on Ubuntu, as well as all the documentation related with the installation on other type of server.
+
+Once the installation is complete, you can check the MongoDB version that has installed.
+
+    $ mongod --version
+    db version v3.2.11
+    git version: 009580ad490190ba33d1c6253ebd8d91808923e4
+    OpenSSL version: OpenSSL 1.0.1f 6 Jan 2014
+    allocator: tcmalloc
+    modules: none
+    build environment:
+        distmod: ubuntu1404
+        distarch: x86_64
+        target_arch: x86_64 
+
+Another option to do that is using the MongoDB shell tool:
+
+    $ mongo
+    MongoDB shell version: 3.2.11
+    connecting to: test
+    > db.version()
+    3.2.11
+
+If at this point you get the next WARNING:
+
+    MongoDB shell version: 3.2.11
+    connecting to: test
+    Server has startup warnings: 
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] 
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** WARNING:     /sys/kernel/mm/transparent_hugepage/enabled is 'always'.
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] **        We suggest     setting it to 'never'
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] 
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** WARNING:     /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] **        We suggest     setting it to 'never'
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten]
+
+You must follow [this] (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/) post installation process.
