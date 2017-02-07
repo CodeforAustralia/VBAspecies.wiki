@@ -66,7 +66,7 @@ If at this point you get the next WARNING:
 
 You must follow [this] (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/) post installation process and everything is going to be OK.
 
-###Install Python and Panda
+###Install Python
 
 The first packages that you need to install are the depencencies:
 
@@ -83,3 +83,9 @@ And finally you can execute the next commands to install Python:
     $ ./configure
     $ make
     $ sudo checkinstall
+
+### Install Panda and PyMongo
+Follow the next instructions for installing Panda and PyMongo for working with MongoDB:
+
+    $ sudo apt-get install python-pandas python-pip
+    $ sudo python -m pip install pymongo
