@@ -20,7 +20,7 @@ The next step is check out if the installation went good typing for example the 
 
 Then you need to install the npm package, that will allow you to install modules and packages to use with Node.js.
 
-    sudo apt-get install npm
+    $ sudo apt-get install npm
 
 And again you should check out the installation status getting the npm's version:
 
