@@ -25,3 +25,5 @@ Then you need to install the npm package, that will allow you to install modules
 And again you should check out the installation status getting the npm's version:
 
     npm -v
+
+###Install MongoDB
