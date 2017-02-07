@@ -27,3 +27,5 @@ And again you should check out the installation status getting the npm's version
     npm -v
 
 ###Install MongoDB
+
+In [this link](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) you can find the whole and official procedure to install MongoDB on Ubuntu, as well as all the documentation related with the installation on other type of server.
