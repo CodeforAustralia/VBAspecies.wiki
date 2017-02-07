@@ -90,4 +90,5 @@ Follow the next instructions for installing Panda and PyMongo for working with M
     $ sudo apt-get install python-pandas python-pip
     $ sudo python -m pip install pymongo
 
-At this point you have the 80% of the process done. The things that remain to finish are clone the github repository, import the species data to the MongoDB and install the Nodejs packages dependencies and that it is!. So let's continue with the final steps!.
+At this point you have the 80% of the process done. The things that remain to finish are clone the github repository, import the species data to the MongoDB and install the Nodejs packages dependencies and that it is!.
+So let's continue with the final steps!.
