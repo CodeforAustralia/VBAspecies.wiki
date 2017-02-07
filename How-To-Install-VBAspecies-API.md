@@ -64,4 +64,4 @@ If at this point you get the next WARNING:
     2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** We suggest setting it to 'never'
     2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten]
 
-You must follow [this] (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/) post installation process.
+You must follow [this] (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/) post installation process and everything is going to be OK.
