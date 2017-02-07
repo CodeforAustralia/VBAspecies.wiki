@@ -65,3 +65,21 @@ If at this point you get the next WARNING:
     2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten]
 
 You must follow [this] (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/) post installation process and everything is going to be OK.
+
+###Install Python and Panda
+
+The first packages that you need to install are the depencencies:
+
+    $ sudo apt-get install build-essential checkinstall
+    $ sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev
+
+Then you have to download the Python package with the installer, for instance, in the Downloads directory:
+
+    $ cd ~/Downloads/
+    $ wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
+
+And finally you can execute the next commands to install Python:
+
+    $ ./configure
+    $ make
+    $ sudo checkinstall
