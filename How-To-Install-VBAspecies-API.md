@@ -57,11 +57,11 @@ If at this point you get the next WARNING:
     connecting to: test
     Server has startup warnings: 
     2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] 
-    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** WARNING:     /sys/kernel/mm/transparent_hugepage/enabled is 'always'.
-    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] **        We suggest     setting it to 'never'
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** WARNING:/sys/kernel/mm/transparent_hugepage/enabled is 'always'.
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** We suggest setting it to 'never'
     2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] 
-    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** WARNING:     /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
-    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] **        We suggest     setting it to 'never'
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
+    2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten] ** We suggest setting it to 'never'
     2016-10-17T04:59:33.862+0000 I CONTROL  [initandlisten]
 
 You must follow [this] (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/) post installation process.
