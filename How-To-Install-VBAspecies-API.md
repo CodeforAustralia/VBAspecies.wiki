@@ -119,9 +119,9 @@ Now you can clone the git repository in a directory that you consider appropriat
 
 ### Import The Species List
 
-cd VBAspecies/py
-python GetSpeciesList.py
-python ImportJsonMongo.py
+    $ cd VBAspecies/py
+    $ python GetSpeciesList.py
+    $ python ImportJsonMongo.py
 
 ### Install the Node.js Packages Dependencies
 
