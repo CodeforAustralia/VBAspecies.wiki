@@ -281,5 +281,6 @@ Now it is everything ready for running the VBAspecies API:
     Node server running on -> http://localhost:4443
     Connected to Database: mongodb://localhost/species
 
-Here you can find information about How to use the VBAspecies API.
-Enjoy it!
+[Here](https://github.com/CodeforAustralia/VBAspecies) you can find information about How to use the VBAspecies API.
+
+Enjoy it and everyone is wellcome to contribute because everyone can all do our part!
