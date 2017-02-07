@@ -1,5 +1,5 @@
 
-VBAspecies API is building in a server side JavaScript platform with Node.js and MongoDB.
+VBAspecies API is building in a server side JavaScript platform with [Node.js](https://nodejs.org/en/) and [MongoDB](https://docs.mongodb.com/manual/introduction/) with a little touch of Python* and Panda*. These last two technologies were used for educational purposes only and are a small part of the API..
 
 **Prerequisites**
 ----
