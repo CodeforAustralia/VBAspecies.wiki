@@ -1,12 +1,10 @@
 **VBAspecies API Wiki**
-
 * [Introduction](https://github.com/CodeforAustralia/VBAspecies/wiki#introduction)
 * [Which species are included?](https://github.com/CodeforAustralia/VBAspecies/wiki#which-species-are-included)
 * [VBAspecies API ](https://github.com/CodeforAustralia/VBAspecies/wiki#vbaspecies-api)
 
 
 **How To Install VBAspecies API**
-
 * [Prerequisites](https://github.com/CodeforAustralia/VBAspecies/wiki/How-To-Install-VBAspecies-API#prerequisites)
 * [Install Node.js and npm (Node.js package manager)](https://github.com/CodeforAustralia/VBAspecies/wiki/How-To-Install-VBAspecies-API#install-nodejs-and-npm-nodejs-package-manager)
 * [Install MongoDB](https://github.com/CodeforAustralia/VBAspecies/wiki/How-To-Install-VBAspecies-API#install-mongodb)
@@ -19,5 +17,4 @@
 * [Run VBAspecies API](https://github.com/CodeforAustralia/VBAspecies/wiki/How-To-Install-VBAspecies-API#run-vbaspecies-api)
 
 **Reference Card VBA Project**
-
 * [A PDF version to print](https://github.com/CodeforAustralia/VBAspecies/wiki/Reference-Card-VBA-Project#a-pdf-version-to-print)
