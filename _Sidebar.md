@@ -18,4 +18,4 @@
 
 **VBA Project Reference Card**
 * [Reference Card Image](https://github.com/CodeforAustralia/VBAspecies/wiki/VBA-Project-Reference-Card#reference-card)
-* [A PDF version to print](https://github.com/CodeforAustralia/VBAspecies/wiki/Reference-Card-VBA-Project#a-pdf-version-to-print)
+* [A PDF version to print](https://github.com/CodeforAustralia/VBAspecies/wiki/VBA-Project-Reference-Card#a-pdf-version-to-print)
